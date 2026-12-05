@@ -5,7 +5,7 @@ This repository serves as a centralized hub for my professional certifications, 
 ## 🏆 Featured Certifications
 
 ### ☁️ Cloud & Infrastructure
-* **IBM Certified Cloud Developer** 
+* **AWS Certified Cloud Practitioner**
 
 ### 🔒 Cybersecurity
 * **CISCO Virtual Internship Program(Internship)** – Issued July 2024
@@ -23,7 +23,7 @@ All certifications listed here are authentic. You can verify them by:
 ---
 
 ## 📈 Learning Roadmap (In Progress)
-- [ ] Learning Backend Architecture for building Scalable and Efficient Workflows.
+- [ ] AI Automation, Agentic AI
 - [ ] Iot,AI/ML  & Cloud Integration
 
 ---
